@@ -197,6 +197,10 @@ docs/              key-files.md, gotchas.md, versioning.md, plans/
 
 Semver. App version lives in [`package.json`](./package.json) and is re-exported from [`src/version.ts`](./src/version.ts) so the UI footer and any saved-document `metadata.appVersion` field stay in sync. The release log lives in [`CHANGELOG.md`](./CHANGELOG.md). Step-type contracts carry an `@N` suffix (e.g. `aes.sub-bytes@1`) and the document file format has its own `schemaVersion` — see [`docs/versioning.md`](./docs/versioning.md) for when each gets bumped and how migrations work.
 
+## Companion project
+
+**[Enigma + cryptanalysis lab](https://github.com/BoykoNeov/enigma-cryptanalysis-lab)** ([live](https://boykoneov.github.io/enigma-cryptanalysis-lab/)) is the other half of this one: historical cipher machines — Enigma, Lorenz, SIGABA, Fialka and their kin — plus measured cryptanalysis, including attack angles on modern constructions (ChaCha/Poly1305, Salsa/XSalsa/XChaCha, AES-SIV/GCM-SIV/GCM nonce misuse). Cryptographer traces how modern cryptography is built, step by step; the lab measures how machines and constructions break. Topics are deliberately not duplicated between the two.
+
 ## License
 
 [Boyko Non-Commercial License v1.0 (BNCL-1.0)](./LICENSE) — free to use, modify, and distribute for **non-commercial purposes**. Commercial use requires a separate written permission from the copyright holder. See [`NOTICE`](./NOTICE) for the short-form summary.
